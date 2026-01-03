@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+header{
+    height: 60px;
+    background-color: rgb(1, 1, 19);
+}
+.text-light{
+    margin-right: 25px;
+}
+.navbar-brand{
+    margin-left: 25px;
+}
+section{
+    min-height: 60vh;
+    background-color: black;
+}
+span{
+background: linear-gradient(120deg,rgb(238, 147, 162),rgb(218, 120, 218),purple);-webkit-background-clip: text;
+background-clip: text;
+color: transparent;
+}
+button{
+    background: linear-gradient(120deg,rgb(238, 147, 162),rgb(218, 120, 218),purple) ;
+    border: none;
+    width: 120px;
+    padding: 3px;
+    color: white;
+    font-weight: bold;
+    
+    
+}
+/* #Photo1, #Photo2 {
+    min-width:40% ; 
+    height: auto;
+    margin-left: 30%; 
+    display: block;
+    margin: 0 auto; 
+} */
+.d {
+    background-color: rgba(71, 69, 69, 0.425);
+    height: auto; 
+    padding: 20px;
+    margin-bottom: 20px;
+}
+.mm{
+    height: 250px;
+    width: 300px;
+}
+/* #mmm{
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+} */
+.h:hover{
+    color: rgb(241, 102, 126);
+    border-bottom: 2px solid palevioletred;
+}
+input{
+    background-color: rgba(1, 1, 20, 0.589) ;
+    border: 1px solid plum;
+    border-radius: 10px;
+    padding: 5px;
+    width: 100%;
+    
+}
+textarea{
+    background-color:rgba(1, 1, 20, 0.589) ;
+    border: 1px solid plum;
+    border-radius: 10px;
+    padding: 5px;
+    width: 100%;
+}
